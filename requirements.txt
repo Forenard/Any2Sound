@@ -1,0 +1,9 @@
+numpy>=1.24
+scipy>=1.10
+Pillow>=10.0
+soundfile>=0.12
+av>=10.0                  # PyAV: FFmpeg binding for video I/O
+tqdm>=4.65
+fastapi>=0.115
+uvicorn[standard]>=0.32
+python-multipart>=0.0.12  # multipart/form-data file upload

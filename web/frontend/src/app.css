@@ -1,0 +1,41 @@
+@import url("https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&display=swap");
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html, body {
+    @apply bg-bg text-slate-200 font-mono;
+    min-height: 100vh;
+  }
+
+  ::-webkit-scrollbar       { width: 6px; height: 6px; }
+  ::-webkit-scrollbar-track { @apply bg-surface; }
+  ::-webkit-scrollbar-thumb { @apply bg-border rounded; }
+}
+
+@layer components {
+  .btn {
+    @apply px-4 py-2 rounded text-sm font-medium transition-all duration-150
+           disabled:opacity-40 disabled:cursor-not-allowed;
+  }
+  .btn-primary {
+    @apply btn bg-accent hover:bg-violet-500 text-white;
+  }
+  .btn-secondary {
+    @apply btn bg-surface border border-border hover:border-accent text-slate-300;
+  }
+  .btn-cyan {
+    @apply btn bg-accent2 hover:bg-cyan-400 text-black font-bold;
+  }
+  .card {
+    @apply bg-surface border border-border rounded-lg p-4;
+  }
+  .label {
+    @apply block text-xs text-dim mb-1 uppercase tracking-wider;
+  }
+  .select {
+    @apply w-full bg-bg border border-border rounded px-3 py-2 text-sm
+           text-slate-200 focus:outline-none focus:border-accent;
+  }
+}

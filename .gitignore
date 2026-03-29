@@ -1,0 +1,41 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+
+# 一時ファイル
+tmp/
+*.tmp
+
+# Node.js
+web/frontend/node_modules/
+web/frontend/dist/
+
+# 環境変数
+.env
+.env.*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# 参照用ソフトウェア（実行時依存なし・手元参照のみ）
+mmsstv/
+mmtty/
+mmvari/
+RX-PSK31/
+RX-SSTV/
+
+# Windows ショートカット・リンクファイル
+*.lnk
+
+# テスト・作業用メディアファイル
+media/
